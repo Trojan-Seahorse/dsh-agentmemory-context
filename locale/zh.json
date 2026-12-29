@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "AgentMemory 记忆 (agentmemory-context)",
+    "description": "为每个用户提示按需召回 AgentMemory 记忆并注入本轮上下文，同时把 DSH 会话中的提示、回复、工具调用与压缩摘要写回 AgentMemory。"
+  }
+}

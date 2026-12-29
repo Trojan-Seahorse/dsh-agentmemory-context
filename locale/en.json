@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "AgentMemory (agentmemory-context)",
+    "description": "Recalls AgentMemory memories for each user prompt and injects them as per-turn context, and captures DSH prompts, replies, tool calls and compaction summaries back into AgentMemory."
+  }
+}

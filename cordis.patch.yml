@@ -1,0 +1,7 @@
+# Bundle patch layer for dsh-agentmemory-context.
+# The row mounts the package main entry as a host-plane Cordis plugin.
+# Deployment-specific settings (url, project, budgets) belong in the profile's
+# own cordis.patch.yml as an id-targeted override of `agentmemory-context`.
+- insert:
+    - id: agentmemory-context
+      name: dsh-agentmemory-context
